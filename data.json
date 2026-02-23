@@ -1,0 +1,156 @@
+[
+    {
+        "id": 1,
+        "nombre": "Franela Capsula Corp",
+        "serie": "Dragon Ball Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5446.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "M"
+    },
+    {
+        "id": 2,
+        "nombre": "Franela Vegetta",
+        "serie": "Dragon Ball Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5447.jpg",
+        "imagen2": "franelas/IMG_5447_2.jpg",
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 3,
+        "nombre": "Franela Gojo",
+        "serie": "Jujutsu Kaisen Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5449.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 4,
+        "nombre": "Franela Inosuke",
+        "serie": "Demon Slayer Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5451.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 5,
+        "nombre": "Franela Jujutsu Kaisen",
+        "serie": "Jujutsu Kaisen Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5452.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 6,
+        "nombre": "Franela Nezuko",
+        "serie": "Demon Slayer Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5453.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 7,
+        "nombre": "Franela Toji Fushiguro",
+        "serie": "Jujutsu Kaisen Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5454.jpg",
+        "imagen2": "franelas/IMG_5454_2.jpg",
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 8,
+        "nombre": "Franela Captain America",
+        "serie": "Marvel Series",
+        "categoria": "Marvel",
+        "precio": 25,
+        "imagen": "franelas/IMG_5456.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 9,
+        "nombre": "Franela Captain America",
+        "serie": "Marvel Series",
+        "categoria": "Marvel",
+        "precio": 25,
+        "imagen": "franelas/IMG_5457.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 10,
+        "nombre": "Franela Punisher",
+        "serie": "Marvel Series",
+        "categoria": "Marvel",
+        "precio": 25,
+        "imagen": "franelas/IMG_5458.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 11,
+        "nombre": "Franela Gon Freecss",
+        "serie": "Hunter x Hunter Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5459.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 12,
+        "nombre": "Franela Samurai",
+        "serie": "Japanese Series",
+        "categoria": "Otros",
+        "precio": 25,
+        "imagen": "franelas/IMG_5460.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 13,
+        "nombre": "Franela Kakashi",
+        "serie": "Naruto Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5462.jpg",
+        "imagen2": "franelas/IMG_5462_2.jpg",
+        "material": "Algodón Premium",
+        "tallas": "L"
+    },
+    {
+        "id": 14,
+        "nombre": "Franela Killua",
+        "serie": "Hunter x Hunter Series",
+        "categoria": "Anime",
+        "precio": 25,
+        "imagen": "franelas/IMG_5464.jpg",
+        "imagen2": null,
+        "material": "Algodón Premium",
+        "tallas": "L"
+    }
+]
