@@ -1,17 +1,6 @@
 [
     {
         "id": 1,
-        "nombre": "Franela Capsula Corp",
-        "serie": "Dragon Ball Series",
-        "categoria": "Anime",
-        "precio": 25,
-        "imagen": "franelas/IMG_5446.jpg",
-        "imagen2": null,
-        "material": "Algodón Premium",
-        "tallas": "M"
-    },
-    {
-        "id": 2,
         "nombre": "Franela Vegetta",
         "serie": "Dragon Ball Series",
         "categoria": "Anime",
@@ -22,7 +11,7 @@
         "tallas": "L"
     },
     {
-        "id": 3,
+        "id": 2,
         "nombre": "Franela Gojo",
         "serie": "Jujutsu Kaisen Series",
         "categoria": "Anime",
@@ -33,7 +22,7 @@
         "tallas": "L"
     },
     {
-        "id": 4,
+        "id": 3,
         "nombre": "Franela Inosuke",
         "serie": "Demon Slayer Series",
         "categoria": "Anime",
@@ -44,7 +33,7 @@
         "tallas": "L"
     },
     {
-        "id": 5,
+        "id": 4,
         "nombre": "Franela Jujutsu Kaisen",
         "serie": "Jujutsu Kaisen Series",
         "categoria": "Anime",
@@ -55,7 +44,7 @@
         "tallas": "L"
     },
     {
-        "id": 6,
+        "id": 5,
         "nombre": "Franela Nezuko",
         "serie": "Demon Slayer Series",
         "categoria": "Anime",
@@ -66,7 +55,7 @@
         "tallas": "L"
     },
     {
-        "id": 7,
+        "id": 6,
         "nombre": "Franela Toji Fushiguro",
         "serie": "Jujutsu Kaisen Series",
         "categoria": "Anime",
@@ -77,7 +66,7 @@
         "tallas": "L"
     },
     {
-        "id": 8,
+        "id": 7,
         "nombre": "Franela Captain America",
         "serie": "Marvel Series",
         "categoria": "Marvel",
@@ -88,7 +77,7 @@
         "tallas": "L"
     },
     {
-        "id": 9,
+        "id": 8,
         "nombre": "Franela Captain America",
         "serie": "Marvel Series",
         "categoria": "Marvel",
@@ -99,7 +88,7 @@
         "tallas": "L"
     },
     {
-        "id": 10,
+        "id": 9,
         "nombre": "Franela Punisher",
         "serie": "Marvel Series",
         "categoria": "Marvel",
@@ -110,7 +99,7 @@
         "tallas": "L"
     },
     {
-        "id": 11,
+        "id": 10,
         "nombre": "Franela Gon Freecss",
         "serie": "Hunter x Hunter Series",
         "categoria": "Anime",
@@ -121,7 +110,7 @@
         "tallas": "L"
     },
     {
-        "id": 12,
+        "id": 11,
         "nombre": "Franela Samurai",
         "serie": "Japanese Series",
         "categoria": "Otros",
@@ -131,19 +120,9 @@
         "material": "Algodón Premium",
         "tallas": "L"
     },
+   
     {
-        "id": 13,
-        "nombre": "Franela Kakashi",
-        "serie": "Naruto Series",
-        "categoria": "Anime",
-        "precio": 25,
-        "imagen": "franelas/IMG_5462.jpg",
-        "imagen2": "franelas/IMG_5462_2.jpg",
-        "material": "Algodón Premium",
-        "tallas": "L"
-    },
-    {
-        "id": 14,
+        "id": 12,
         "nombre": "Franela Killua",
         "serie": "Hunter x Hunter Series",
         "categoria": "Anime",
